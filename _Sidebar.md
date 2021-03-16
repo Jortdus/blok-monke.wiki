@@ -1,7 +1,7 @@
 ### Design
 [👍 Job stories](https://github.com/StanBankras/amatch/wiki/Job-stories)
 
-[🖼 Wireframes](https://github.com/StanBankras/amatch/wiki/Design-wireframes)
+[🖼 Wireframes](https://github.com/StanBankras/amatch/wiki/wireframes)
 
 [:crystal_ball: Design](https://github.com/StanBankras/amatch/wiki/Design)
 
