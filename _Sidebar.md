@@ -1,36 +1,36 @@
 ### Design
-[👍 Job stories](https://github.com/StanBankras/amatch/wiki/Job-stories)
+[👍 Job stories](https://github.com/Jortdus/blok-monke/wiki/Job-stories)
 
-[🖼 Wireframes](https://github.com/StanBankras/amatch/wiki/wireframes)
+[🖼 Wireframes](https://github.com/Jortdus/blok-monke/wiki/wireframes)
 
-[:crystal_ball: Design](https://github.com/StanBankras/amatch/wiki/Design)
+[:crystal_ball: Design](https://github.com/Jortdus/blok-monke/wiki/Design)
 
 ### Features 
-[🔑 Creating an account & login in](https://github.com/StanBankras/amatch/wiki/Register-and-Login)
+[🔑 Creating an account & login in](#)
 
-[👫 Matchmaking](https://github.com/StanBankras/amatch/wiki/Feature:-Matchmaking)
+[👫 Matchmaking](#)
 
-[💬 Liking & communication](https://github.com/StanBankras/amatch/wiki/Feature:-liking-&-communication)
+[💬 Liking & communication](#)
 
-[📃 User dashboard & profile](https://github.com/StanBankras/amatch/wiki/Feature:-user-dashboard-&-profile-page)
+[📃 User dashboard & profile](#)
 
 ### Code standards
-[:lock: Code standards](https://github.com/StanBankras/amatch/wiki/Code-standards)
+[:lock: Code standards](https://github.com/Jortdus/blok-monke/wiki/Code-standards)
 
 ### Technology
-[:file_folder: Database](https://github.com/StanBankras/amatch/wiki/Database-Structure)
+[:file_folder: Database](https://github.com/Jortdus/blok-monke/wiki/Database-Structure)
 
-[:page_with_curl: Templating](https://github.com/StanBankras/amatch/wiki/Templating)
+[:page_with_curl: Templating](https://github.com/Jortdus/blok-monke/wiki/Templating)
 
-[📦 NPM packages](https://github.com/StanBankras/amatch/wiki/NPM-Packages)
+[📦 NPM packages](https://github.com/Jortdus/blok-monke/wiki/NPM-Packages)
 
 ### Topics
-[:globe_with_meridians: App deployment](https://github.com/StanBankras/amatch/wiki/Topic:-Continuous-deployment)
+[:globe_with_meridians: App deployment](#)
 
-[:eyes: Database relations](https://github.com/StanBankras/amatch/wiki/Topic:-Database-relations)
+[:eyes: Database relations](#)
 
-[:wrench: Split route logic](https://github.com/StanBankras/amatch/wiki/Topic:-Split-route-logic)
+[:wrench: Split route logic](#)
 
-[📤 External API](https://github.com/StanBankras/amatch/wiki/Topic:-External-API)
+[📤 External API](#)
 
-[🔐 Password Hashing ](https://github.com/StanBankras/amatch/wiki/Topic:-Password-Hashing)
+[🔐 Password Hashing ](#)
