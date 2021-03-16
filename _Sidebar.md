@@ -18,7 +18,7 @@
 [:lock: Code standards](https://github.com/Jortdus/blok-monke/wiki/Code-standards)
 
 ### Technology
-[:file_folder: Database](https://github.com/Jortdus/blok-monke/wiki/Database-Structure)
+[:file_folder: Database](https://github.com/Jortdus/blok-monke/wiki/Database)
 
 [:page_with_curl: Templating](https://github.com/Jortdus/blok-monke/wiki/Templating)
 
