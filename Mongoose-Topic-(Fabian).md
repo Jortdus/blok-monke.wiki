@@ -11,6 +11,15 @@ Mongoose translates documunents in a MongoDB database to objects in the program.
 * Queries use function chaining rather than embedded mnemonics which result in code that is more flexible and readable, therefore more maintainable as well.
 
 Mongoose uses schemas to model the data an application wishes to store and manipulate in MongoDb.
+```javascript
+
+const persoonSchema = new mongoose.Schema({
+    voornaam:String,
+    achternaam:String,
+    gamertag:String
+})
+
+```
 
 ## Resources
 
