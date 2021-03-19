@@ -10,7 +10,7 @@ Mongoose translates documunents in a MongoDB database to objects in the program.
 * Functions may be attached to Models in MongooseJS. This allows for seamless incorporation of new functionality.
 * Queries use function chaining rather than embedded mnemonics which result in code that is more flexible and readable, therefore more maintainable as well.
 
-Mongoose uses schemas to model the data an application wishes to store and manipulate in MongoDb.
+Everything in Mongoose starts with a Schema. Each schema maps to a MongoDB collection and defines the shape of the documents within that collection.
 ```javascript
 
 const persoonSchema = new mongoose.Schema({
@@ -24,6 +24,17 @@ The schema describes the attributes of the properties (aka fields) the applicati
 * Whether or not it is required or optional.
 * Is it’s value unique, meaning that the database is allowed to contain only one document with that value in that property.
 
+## SchemaTypes
+
+SchemaTypes are sort of configuration objects for a Mongoose model. A SchemaType is then a configuration object for an individual property. A SchemaType says what type a given path should have, whether it has any getters/setters, and what values are valid for that path.
+
+```javascript
+const schema = new Schema({ name: String });
+schema.path('name') instanceof mongoose.SchemaType; // true
+schema.path('name') instanceof mongoose.Schema.Types.String; // true
+schema.path('name').instance; // 'String'
+
+```
 
 ## Resources
 
