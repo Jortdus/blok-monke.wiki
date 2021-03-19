@@ -25,7 +25,9 @@
 [📦 NPM packages](https://github.com/Jortdus/blok-monke/wiki/NPM-Packages)
 
 ### Topics
-[:globe_with_meridians: GitHub Rules](#)
+[:globe_with_meridians: Mongoose Topic (Fabian)](https://github.com/Jortdus/blok-monke/wiki/Mongoose-Topic-(Fabian)
+
+[:globe_with_meridians: GitHub Rules](https://github.com/Jortdus/blok-monke/wiki/Mongoose-Topic-(Fabian))
 
 [:globe_with_meridians: App deployment](#)
 
