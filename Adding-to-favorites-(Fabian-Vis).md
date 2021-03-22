@@ -7,7 +7,9 @@ The page shows a number of people. These people are steam profiles. The user the
 ## Progress
 
 We all agreed to work with Mongoose. That meant that i had to refractor my code because most of my code was written with the standard MongoClient progress in mind. 
-For example: Because i worked individually first on my feature all the code wasnt very team friendly. There were no route's i didn't use any model structure or MVC. This ofcourse wasn't gonna cut it when working in a team
+For example: Because i worked individually first on my feature all the code wasnt very team friendly. There were no route's, i didn't use any model structure or MVC. This ofcourse wasn't gonna cut it when working in a team. One of the most important changes was to make sure all my code worked with routes. This ofcourse caused a lot of problems at first because my coded wasnt design for this kind of work at all.
+
+The first thing i worked on was making sure i make connection with the db Mongoose style. Below you can find my old way of connecting to the DB:
 
 ```javascript
 function main() {
@@ -47,3 +49,20 @@ function main() {
         })
       })
 ```
+In my new version i tried to make it much cleaner. I made a model folder an in the model folder i made a file named db.js. in db.js 
+i made the database connection and called the database connection with a single line in the server.js file. This instantly made the file more team friendly by 1. Cleaning the code from 20 lines to 1 and 2. If we all have the same structure when making a db connection this will avoid a lot of problems.
+```javascript
+const connectDB = require('./model/db.js')
+// const SteamAPI = require('steamapi');
+// const steam = new SteamAPI(process.env.STEAMAPI);
+const User = require("./model/user.js")
+const steamFetch = require("./route/steamFetch.js")
+const profile = require("./route/profile.js")
+const likeFeature = require("./route/likeFeature")
+
+// call on db connection module
+connectDB();
+
+```
+
+After making a database connection it was time to refractor my own code because it didnt work the Mongoose way. I made sure my function was routable and added a single line to the server.js: 
