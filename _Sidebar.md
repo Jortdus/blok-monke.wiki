@@ -8,7 +8,7 @@
 ### Features 
 [🔑 Creating an account & login in](#)
 
-[⭐ Adding to favorites (Fabian Vis)](#)
+[⭐ Adding to favorites (Fabian Vis)](#https://github.com/Jortdus/blok-monke/wiki/Adding-to-favorites-(Fabian-Vis))
 
 [💬 Liking & communication](#)
 
