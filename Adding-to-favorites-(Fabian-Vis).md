@@ -103,3 +103,5 @@ router.post('/liked', (req, res) => {
       res.redirect('/liked')
     })
 ```
+
+After everything went correct with merging each others features (believe me it didnt go well the first time) we started to figure out how to connect our features in the best way.
