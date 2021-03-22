@@ -70,3 +70,36 @@ After making a database connection it was time to refractor my own code because 
 ```javascript
 app.use(likeFeature)
 ```
+
+The refractoring progress was quite something because it meant rewriting a lot of my code. For example my post function went from: 
+```javascript
+app.post('/liked', (req, res) => {
+        let likes;
+        if (typeof req.body.personen === 'string') {
+          likes = [req.body.personen]
+        }
+        // wanneer het wel een array is.
+        else {
+          likes = req.body.personen
+        }
+        const promises = likes.map( like => {
+          // hier wordt alles in de database gezet.
+          return personenCollection.insertOne({persoon:like})
+        })
+        Promise.all(promises) 
+          .then(results => {
+              res.redirect('/liked')
+            })
+            .catch(error => console.error(error))
+    })
+```
+
+To this:
+
+```javascript
+router.post('/liked', (req, res) => {
+    const persoon = new Persoon(req.body)
+    persoon.save().then( () => {
+      res.redirect('/liked')
+    })
+```
