@@ -66,3 +66,7 @@ connectDB();
 ```
 
 After making a database connection it was time to refractor my own code because it didnt work the Mongoose way. I made sure my function was routable and added a single line to the server.js: 
+
+```javascript
+app.use(likeFeature)
+```
