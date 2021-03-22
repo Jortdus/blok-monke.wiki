@@ -8,7 +8,7 @@
 ### Features 
 [🔑 Creating an account & login in](#)
 
-[👫 Matchmaking](#)
+[❤️ Adding to favorites (Fabian Vis)](#)
 
 [💬 Liking & communication](#)
 
