@@ -9,4 +9,4 @@
 ## CSS
 
 * Consistent use of EM & PX
-* 
+* Space when using rule { in rule declarations
