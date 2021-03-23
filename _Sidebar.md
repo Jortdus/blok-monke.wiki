@@ -29,7 +29,7 @@
 
 [:globe_with_meridians: GitHub Rules](https://github.com/Jortdus/blok-monke/wiki/Mongoose-Topic-(Fabian))
 
-[:globe_with_meridians: GitHub Rules](https://github.com/Jortdus/blok-monke/wiki/Error-handling-(Sietse-Roos))
+[:globe_with_meridians: Error Handling](https://github.com/Jortdus/blok-monke/wiki/Error-handling-(Sietse-Roos))
 
 [:globe_with_meridians: App deployment](#)
 
