@@ -10,15 +10,15 @@ We believe code standards are even more important when working as a team. When u
 
 ## CSS
 
-* Consistent use of EM & PX
+* Consistent use of **EM** & **PX**
 * Space when using rule { in rule declarations
-* Avoid using float properties
-* We use CSS3 syntax
+* Avoid using **float** properties
+* We use **CSS3** syntax
 * Try to avoid !important
 
 ## Javascript
 
-* We make use of camelCase
-* We never use var only const and let
-* We use ES6 syntax
+* We make use of **camelCase**
+* We never use **var** only **const** and **let**
+* We use **ES6** syntax
 * We don't end a statement with a semi-colon
