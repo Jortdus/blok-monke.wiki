@@ -33,10 +33,3 @@
 
 [:globe_with_meridians: App deployment](#)
 
-[:eyes: Database relations](#)
-
-[:wrench: Split route logic](#)
-
-[📤 External API](#)
-
-[🔐 Password Hashing ](#)
