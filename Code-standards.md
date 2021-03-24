@@ -14,6 +14,7 @@ We believe code standards are even more important when working as a team. When u
 * Space when using rule { in rule declarations
 * Avoid using float properties
 * We use CSS3 syntax
+* Try to avoid !important
 
 ## Javascript
 
