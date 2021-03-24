@@ -5,13 +5,15 @@ We believe code standards are even more important when working as a team. When u
 ## HTML
 
 * Use Semantic HTML
-* Only use Div's when absolutely necessary 
+* Only use Div's when absolutely necessary (styling)
 * Clear naming of classes
 
 ## CSS
 
 * Consistent use of EM & PX
 * Space when using rule { in rule declarations
+* Avoid using float properties
+* We use CSS3 syntax
 
 ## Javascript
 
