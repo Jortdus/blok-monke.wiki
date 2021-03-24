@@ -20,5 +20,16 @@ Of the 4 features we have we use 3 collections:
 <img width="787" alt="Schermafbeelding 2021-03-24 om 11 55 23" src="https://user-images.githubusercontent.com/70572501/112299170-d4054e80-8c97-11eb-9630-297901fefea7.png">
 
 
+## Database Acces
+
+We decided to make a new account on MongoDB Atlas and we shared the account information with each other.
+
+## Network Acces
+
+Instead of whitelisting everyones IP individually we decided to whitelist the 0.0.0.0/0 IP. We also did this with Heroku deployment in mind because that also gave some errors.
+
+<img width="1083" alt="Schermafbeelding 2021-03-24 om 11 59 15" src="https://user-images.githubusercontent.com/70572501/112299727-5c83ef00-8c98-11eb-91e1-00b9eab56160.png">
+
+
 
 
