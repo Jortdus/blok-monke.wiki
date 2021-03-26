@@ -215,9 +215,15 @@ router.post('/liked', (req, res) => {
       res.redirect('/liked')
     })
 ```
+## Key points i took from learning mongoose
+* The ability to edit everything inside a schema is top tier
+* The code is much more understandable (Most of the time its less code then with MongoDB)
+* Refactoring all my code actually helped me understand Node.js more in general (fixing errors and such)
+* Although i haven't had to opportunity to use it in my project the ability to give SchemaTypes certain requirements is extremely handy 
 
-
-
+```javascript
+age:     { type: Number, min: 18, max: 65 },
+```
 ## Resources
 
 Medlock, J. (2020, 29 juni). An Overview of MongoDB & Mongoose - Chingu. Medium. https://medium.com/chingu/an-overview-of-mongodb-mongoose-b980858a8994#:%7E:text=The%20three%20main%20advantages%20of,document%20properties%20and%20validating%20data.
