@@ -91,7 +91,9 @@ m.save(callback);
 
 ```
 
-## Progress
+
+
+## Progress & Applying knowledge
 
 We all agreed to work with Mongoose. That meant that i had to refractor my code because most of my code was written with the standard MongoClient progress in mind. 
 For example: Because i worked individually first on my feature all the code wasnt very team friendly. There were no route's, i didn't use any model structure or MVC. This ofcourse wasn't gonna cut it when working in a team. One of the most important changes was to make sure all my code worked with routes. This ofcourse caused a lot of problems at first because my coded wasnt design for this kind of work at all.
