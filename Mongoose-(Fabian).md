@@ -90,8 +90,31 @@ m.map = new Map([['key', 'value']]);
 m.save(callback);
 
 ```
+## Mongoose Queries
 
+Mongoose has a different way of executing CRUD operations. These operations are executed with functions and each of these functions returns a mongoose query object.
 
+A couple of examples of CRUD operation functions are:
+
+```javascript
+Model.findById()
+Model.findByIdAndDelete()
+Model.deleteOne()
+Model.findOne()
+Model.findOneAndDelete()
+Model.updateOne()
+```
+
+And here an example of a CRUD operation fully executed:
+
+```javascript
+router.post('/deletePersoon', (req, res) => {
+    Persoon.findByIdAndDelete(req.body.deletePersoon).then(result => {
+      console.log(result)
+    res.redirect('/liked')
+  })
+})
+```
 
 ## Progress & Applying knowledge
 
