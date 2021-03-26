@@ -25,7 +25,7 @@
 [📦 NPM packages](https://github.com/Jortdus/blok-monke/wiki/NPM-Packages)
 
 ### Topics
-[:globe_with_meridians: Mongoose (Fabian)](https://github.com/Jortdus/blok-monke/wiki/Adding-to-favorites-(Fabian-Vis))
+[:globe_with_meridians: Mongoose (Fabian)](https://github.com/Jortdus/blok-monke/wiki/Mongoose-(Fabian))
 
 [:globe_with_meridians: GitHub Rules](https://github.com/Jortdus/blok-monke/wiki/Mongoose-Topic-(Fabian))
 
