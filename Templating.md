@@ -12,7 +12,7 @@ app.set("view engine", "ejs")
 app.set("views", path.join(__dirname, "views"))
 ```
 
-If you want to show data in ejs you should use `<% =%>`, small example:
+If you want to show data in ejs you should use `<%= %>`, small example:
 ``` ejs
 <% blog.forEach(function(theblog) { %>
   <%= theblog.title %> | <%= theblog.message %>
