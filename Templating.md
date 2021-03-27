@@ -3,7 +3,7 @@
 We really like working with EJS because it reminds us a bit of PHP. It is clear and nice to use. Setting it up was simple and it works as it should work. 
 It was also convenient that we all used EJS. There were few problems with merging with the .ejs pages.
 
-Ejs can be installed by putting `$ npm install ejs` in bash.
+EJS can be installed by putting `$ npm install ejs` in bash.
 
 To use EJS you have to put this at the top of your javascript file:
 ``` js
