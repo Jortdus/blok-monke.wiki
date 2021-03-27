@@ -19,7 +19,7 @@ A user will login using their steamID or username and in the future with openID 
 ## Table of Contents
 * [Features](#features)
 * [Usage](#usage)
-* [Databse](#The database)
+* [Databse](#Thedatabase)
 * [Contributors](#Contributors)
 * [Support](#support)
 * [Credits](#credits)
