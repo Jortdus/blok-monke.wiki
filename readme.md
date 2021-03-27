@@ -1,4 +1,4 @@
-# Monkey Monday
+# ![logo](https://user-images.githubusercontent.com/30145681/112718115-386f1a80-8ef1-11eb-9a50-d0c9ffd422ab.png) Monkey Monday
 
 [![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)](https://blok-monke.herokuapp.com/)
 [![forthebadge](https://forthebadge.com/images/badges/check-it-out.svg)](https://blok-monke.herokuapp.com/)
