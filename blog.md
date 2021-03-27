@@ -2,6 +2,8 @@
 
 **When** i want to say something about a game i **want** to be able to do this on a platform with other gamers so **that** people who might find it interesting can read it
 
+## Information
+
 Hi, I am Tim and i'm working on a blog feature for our app. The intention of my original feature was that you could add a game to your account and delete it. But we found out that this was not really necessary so I came up with something else; a blog. You can read and delete the blogs with the logged in account. You can also write a blog, here your username is entered and you can write a title and message yourself.
 
 When we started we immediately ran into the first problem, in the group there were people who used Mongoose and people who used mongoClient. We chose to convert everything to mongoose, which was a hassle. But it worked. With mongoose we were also able to work better with MVC, put everything in routes and create separate files so that we do not overwrite each other's work.
