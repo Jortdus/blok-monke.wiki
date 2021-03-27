@@ -4,3 +4,9 @@ The feature that i (Fabian Vis) will be working on in this team assignment is: A
 Based on the data that has been pulled out of the database with the steam api my page shows recently played steam accounts. 
 The page shows a number of people. These people are steam profiles. The user then can add these people to a favorites list. This list can then be viewed by the user where he can view the profile(which is part of sietse's feature) and even delete the added steam profile. 
 
+## How to navigate my feature
+
+First you have to login with an existing steam profile. After loggin in you can chose to start the matching progress. The results you see on this page are from a big database with added steam profile's on our website.
+
+<img width="350" alt="Schermafbeelding 2021-03-27 om 15 02 21" src="https://user-images.githubusercontent.com/70572501/112723163-7c701880-8f0d-11eb-8976-43f06f9d69a6.png"> 
+
