@@ -2,7 +2,7 @@
 
 **When** i want to say something about a game i **want** to be able to do this on a platform with other gamers so **that** people who might find it interesting can read it
 
-## Information
+## Blog
 
 Hi, I am Tim and i'm working on a blog feature for our app. The intention of my original feature was that you could add a game to your account and delete it. But we found out that this was not really necessary so I came up with something else; a blog. You can read and delete the blogs with the logged in account. You can also write a blog, here your username is entered and you can write a title and message yourself.
 
