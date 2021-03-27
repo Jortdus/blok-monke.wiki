@@ -1,6 +1,6 @@
 ## Ejs 
 
-We really like working with Ejs because it reminds us a bit of PHP. It is clear and nice to use. Setting it up was simple and it works as it should work. 
+We really like working with EJS because it reminds us a bit of PHP. It is clear and nice to use. Setting it up was simple and it works as it should work. 
 It was also convenient that we all used EJS. There were few problems with merging with the .ejs pages.
 
 Ejs can be installed by putting `$ npm install ejs` in bash.
