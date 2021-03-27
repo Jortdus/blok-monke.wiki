@@ -33,3 +33,5 @@
 
 [:globe_with_meridians: App deployment](#)
 
+[readme](https://github.com/Jortdus/blok-monke/wiki/readme)
+
