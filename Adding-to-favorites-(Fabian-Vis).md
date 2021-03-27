@@ -1,3 +1,7 @@
+## Job Story
+**When** I like a person because I find this person interesting I **want** to find this person in a list so **that** I can have a clear overview of the people I want to game with.
+
+
 ## Favorites
 
 The feature that i (Fabian Vis) will be working on in this team assignment is: Adding a person to a favorites page. 
