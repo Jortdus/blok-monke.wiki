@@ -8,7 +8,7 @@
 ### Features 
 [🔑 Creating an account & login in](#)
 
-[⭐ Adding to favorites (Fabian Vis)](https://github.com/Jortdus/blok-monke/wiki/Adding-to-favorites-(Fabian-Vis))
+[⭐ Adding to favorites (Fabian)](https://github.com/Jortdus/blok-monke/wiki/Adding-to-favorites-(Fabian-Vis))
 
 [💬 Liking & communication](#)
 
@@ -27,7 +27,7 @@
 ### Topics
 [:globe_with_meridians: Mongoose (Fabian)](https://github.com/Jortdus/blok-monke/wiki/Mongoose-(Fabian))
 
-[:globe_with_meridians: MVC Model (Tim de Roller)](https://github.com/Jortdus/blok-monke/wiki/Mongoose-Topic-(Fabian))
+[:globe_with_meridians: MVC Model (Tim)](https://github.com/Jortdus/blok-monke/wiki/Mongoose-Topic-(Fabian))
 
 [:globe_with_meridians: Error Handling](https://github.com/Jortdus/blok-monke/wiki/Error-handling-(Sietse-Roos))
 
