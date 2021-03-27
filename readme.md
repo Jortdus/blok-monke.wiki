@@ -47,7 +47,13 @@ To clone and run this application, you need [Git](https://git-scm.com/) and [Nod
 Note: If you're using Linux Bash for Windows, [see this guide](https://www.howtogeek.com/261575/how-to-run-graphical-linux-desktop-applications-from-windows-10s-bash-shell/) or use `node` from the command prompt.
 
 ## Support
-Don't bother us.
+If there is a problem, please contact us. we are happy to help! You can find our email's down at [Contributers](https://github.com/Jortdus/blok-monke/wiki/readme#contributers)
+
+# Contributers
+Tim de Roller // [timderoller@gmail.com](timderoller@gmail.com)
+Fabian Vis
+Jort 
+Sietse Roos
 
 ## Credits
 This project uses the following open source packages:
