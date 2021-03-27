@@ -1,7 +1,7 @@
 # Monkey Monday
 
 [![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)](#)
-[![forthebadge](https://forthebadge.com/images/badges/check-it-out.svg)](blok-monke.herokuapp.com/)
+[![forthebadge](https://forthebadge.com/images/badges/check-it-out.svg)](www.blok-monke.herokuapp.com/)
 
 ![node-current](https://img.shields.io/node/v/npm)
 ![npm](https://img.shields.io/npm/v/npm)
