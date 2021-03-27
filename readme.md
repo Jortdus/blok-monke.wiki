@@ -19,6 +19,8 @@ A user will login using their steamID or username and in the future with openID 
 ## Table of Contents
 * [Features](#features)
 * [Usage](#usage)
+* [Databse](#The database)
+* [Contributors](#Contributors)
 * [Support](#support)
 * [Credits](#credits)
 * [License](#license)
@@ -90,13 +92,26 @@ The database will look something like this:
 | like | int32 | 1 |
 | dislike | int32 | 4 |
 
+### users
+| Table | Type | Value |
+| --- | --- | --- |
+| _id | ObjectId | Id mongodb |
+| username | string | maggness |
+| steamID | string | 76561198076958988 |
+| country | string | maggness has decided to not share this information |
+| profilePicture | string | https://steamcdn-a.akamaihd.net/steamcommunity/public/images |
+| gameGenre | string  | FPS |
+
 ## Support
 If there is a problem, please contact us. we are happy to help! You can find our email's down at [Contributors](https://github.com/Jortdus/blok-monke/wiki/readme#Contributors)
 
 ## Contributors
 Tim de Roller // [timderoller@gmail.com](timderoller@gmail.com)
+
 Fabian Vis // [fabianvis988@gmail.com](fabianvis988@gmail.com)
+
 Jort 
+
 Sietse Roos
 
 ## Credits
