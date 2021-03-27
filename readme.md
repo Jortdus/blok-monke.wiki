@@ -19,7 +19,7 @@ A user will login using their steamID or username and in the future with openID 
 ## Table of Contents
 * [Features](#features)
 * [Usage](#usage)
-* [Databse](#Thedatabase)
+* [Databse](#Database)
 * [Contributors](#Contributors)
 * [Support](#support)
 * [Credits](#credits)
@@ -48,7 +48,7 @@ To clone and run this application, you need [Git](https://git-scm.com/) and [Nod
 
 Note: If you're using Linux Bash for Windows, [see this guide](https://www.howtogeek.com/261575/how-to-run-graphical-linux-desktop-applications-from-windows-10s-bash-shell/) or use `node` from the command prompt.
 
-## The database
+## Database
 You will need to do a few more things to get it running, first you need to setup your database. You can do this by folowing the documentation of MongoDB. [here is the link](https://docs.mongodb.com/guides/server/drivers/) You will have to make a account/login, create a `cluter`, click on `collections`, and then on `create database`.
 
 If you have a database you will have to create a .env file in the same folder where the sever.js is. 
