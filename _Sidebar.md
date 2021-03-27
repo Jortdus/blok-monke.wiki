@@ -12,7 +12,7 @@
 
 [💬 Liking & communication](#)
 
-[📃 User Blog (Tim de Roller)](#)
+[📃 User Blog (Tim de Roller)](https://github.com/Jortdus/blok-monke/wiki/blog)
 
 ### Code standards
 [:lock: Code standards](https://github.com/Jortdus/blok-monke/wiki/Code-standards)
