@@ -50,10 +50,10 @@ Note: If you're using Linux Bash for Windows, [see this guide](https://www.howto
 If there is a problem, please contact us. we are happy to help! You can find our email's down at [Contributers](https://github.com/Jortdus/blok-monke/wiki/readme#contributers)
 
 # Contributers
-Tim de Roller // [timderoller@gmail.com](timderoller@gmail.com)
-Fabian Vis // [fabianvis988@gmail.com](fabianvis988@gmail.com)
-Jort 
-Sietse Roos
+* Tim de Roller // [timderoller@gmail.com](timderoller@gmail.com)
+* Fabian Vis // [fabianvis988@gmail.com](fabianvis988@gmail.com)
+* Jort 
+* Sietse Roos
 
 ## Credits
 This project uses the following open source packages:
