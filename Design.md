@@ -1,1 +1,1 @@
-swag
+![stijlgidsTeam](https://user-images.githubusercontent.com/30145681/112717983-58520e80-8ef0-11eb-98fa-4d8de32a770f.png)
