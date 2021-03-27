@@ -51,7 +51,7 @@ If there is a problem, please contact us. we are happy to help! You can find our
 
 # Contributers
 Tim de Roller // [timderoller@gmail.com](timderoller@gmail.com)
-Fabian Vis
+Fabian Vis // [fabianvis988@gmail.com](fabianvis988@gmail.com)
 Jort 
 Sietse Roos
 
