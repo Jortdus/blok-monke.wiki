@@ -1,3 +1,7 @@
+## Fetching steam data from an API
+
+When I'm logging into the matching app, I want to be able to link my steam account to the app
+
 ## Adding to favorites
 
 **When** I like a person because I find this person interesting I **want** to find this person in a list so **that** I can have a clear overview of the people I want to game with.
