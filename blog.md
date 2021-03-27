@@ -3,6 +3,7 @@ Hi, I am Tim and i'm working on a blog feature for our app. The intention of my 
 ## How to navigate to my feature
 
 First you will have to login into a steam account or add one. You will land on the profile page where you can see a "Blog" button.
+
 ![image](https://user-images.githubusercontent.com/30145681/112717588-1b851800-8eee-11eb-828f-e2411c3757d5.png)
 
 Here you can select what you want to do, read the blogs (click the Book) or write one (Click the +).
