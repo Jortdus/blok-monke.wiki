@@ -10,3 +10,10 @@ First you have to login with an existing steam profile. After loggin in you can 
 
 <img width="350" alt="Schermafbeelding 2021-03-27 om 15 02 21" src="https://user-images.githubusercontent.com/70572501/112723163-7c701880-8f0d-11eb-8976-43f06f9d69a6.png"> 
 
+
+You can then chose to either view your favorites (this list is probably empty when its your first time on the website) or start adding people based on their preferences. After you have added a person this person gets added to a favorites list.
+
+
+<img width="349" alt="Schermafbeelding 2021-03-27 om 15 06 34" src="https://user-images.githubusercontent.com/70572501/112723310-0e782100-8f0e-11eb-8ab0-52dd200a06a2.png">
+
+
