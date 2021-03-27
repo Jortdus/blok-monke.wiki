@@ -84,7 +84,7 @@ The database will look something like this:
 | Table | Type | Value |
 | --- | --- | --- |
 | _id | ObjectId | Id mongodb |
-| foto | string | https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/19/19acceb865026bd56e665ba2d62dca92e8857695_medium.jpg |
+| foto | string | https://steamcdn-a.akamaihd.net/steamcommunity/_medium.jpg |
 | genre | string | MMORPG |
 | gamertag | string | deaap2 |
 | like | int32 | 1 |
