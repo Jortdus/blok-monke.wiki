@@ -24,6 +24,6 @@ Integrating the SteamAPI was done using this [package](https://www.npmjs.com/pac
 ```javascript
 const SteamAPI = require('steamapi');
 const steam = new SteamAPI('steam token');
-```
+``
 _Initializing a new SteamAPI user _
 
