@@ -1,0 +1,15 @@
+## What are APIs?
+
+APIs or Application Programming Interface is an intermediary  that allows a website of application to connect to, most of the time, another application. With a fetch request, you are able to request data from an API based on parameters you provide to the API. 
+
+## Why would you use an API?
+
+Whenever you create an application or website and want to fetch information from an external source, for example weather information. 
+APIs often require an API key, a lot of APIs are not free and you buy access to the API with an API key. With this API key you gain access to the API. With for example an weather API, you can send a request to the weather API with the location of the area you want to request weather information from.
+
+## Most used APIs
+
+* Google Analytics | API used to retrieve data linked to the activity on your website tracked by google.
+* Google Maps      | The Google Maps API is widely used, whenever you use a Google Maps widget to show your companies location, you are using an API.
+* Google Fonts     | Most of us have all used a Google Font to improve the look of our website, without noticing you have been using an API.
+* Youtube          | Whenever you embed a video from youtube on your website, you are using the Youtube API.
