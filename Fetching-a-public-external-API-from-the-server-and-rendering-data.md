@@ -41,7 +41,7 @@ steam.resolve(steamUser).then(id => {
     steam.getUserSummary(id).then(userSummary => {
         console.log(userSummary)
     /**
-    PlayerSummary {
+    userSummary {
         avatar: {
             small: 'https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/7f/7fdf55394eb5765ef6f7be3b1d9f834fa9c824e8.jpg',
             medium: 'https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/7f/7fdf55394eb5765ef6f7be3b1d9f834fa9c824e8_medium.jpg',
@@ -62,6 +62,10 @@ steam.resolve(steamUser).then(id => {
     })
 })
 ```
+
+This data is filtered and entered into a database collection. 
+There is a lot more possible with this API but because of the scope of the project, I decided to stick to the userSummary.
+The API gives you the ability to check the games in the users library, how much they have played those games and what games they have played recently.
 
 
 
