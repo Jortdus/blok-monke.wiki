@@ -26,5 +26,13 @@ Integrating the SteamAPI was done using this [package](https://www.npmjs.com/pac
 const SteamAPI = require('steamapi');
 const steam = new SteamAPI('steam token');
 ```
+### Example of fetching a users SteamID using the API
+
+```javascript
+steam.resolve('https://steamcommunity.com/id/jortdus').then(id => {
+    console.log(id); // 76561198088092037
+});
+```
+
 
 
