@@ -18,4 +18,12 @@ APIs often require an API key, a lot of APIs are not free and you buy access to 
 
 the SteamAPI gives access to an HTTP based Web API which can be used to access many Steamworks (Steamworks is a set of tools and services that help game developers and publishers build their games ) features. The API contains public methods that can be accessed from any application capable of making an HTTP request, such as game client or server. Some features however are locked behind privacy settings of users and will return as undefined in an API request. 
 
+## SteamAPI (NPN package)
+Integrating the SteamAPI was done using this [package](https://www.npmjs.com/package/steamapi#steamapigetuserbadgesid-%E2%87%92-codepromiseltplayerbadgesgtcode). It gives you the ability to request a list of data from the SteamAPI. 
+
+``js 
+const SteamAPI = require('steamapi');
+const steam = new SteamAPI('steam token');
+``
+_Initializing a new SteamAPI user _
 
