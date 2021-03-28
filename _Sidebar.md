@@ -31,7 +31,7 @@
 
 [:globe_with_meridians: Error Handling](https://github.com/Jortdus/blok-monke/wiki/Error-handling-(Sietse-Roos))
 
-[:globe_with_meridians: App deployment](#)
+[:globe_with_meridians: API Fetching](#)
 
 [readme](https://github.com/Jortdus/blok-monke/wiki/readme)
 
