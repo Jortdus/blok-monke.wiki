@@ -13,3 +13,9 @@ APIs often require an API key, a lot of APIs are not free and you buy access to 
 * [Google Maps](https://cloud.google.com/maps-platform/) | The Google Maps API is widely used, whenever you use a Google Maps widget to show your companies location, you are using an API.
 * [Google Fonts](https://developers.google.com/fonts/docs/developer_api) | Most of us have all used a Google Font to improve the look of our website, without noticing you have been using an API.
 * [Youtube](https://developers.google.com/youtube/documentation/) | Whenever you embed a video from Youtube on your website, you are using the Youtube API.
+
+## SteamAPI
+
+the SteamAPI gives access to an HTTP based Web API which can be used to access many Steamworks (Steamworks is a set of tools and services that help game developers and publishers build their games ) features. The API contains public methods that can be accessed from any application capable of making an HTTP request, such as game client or server. Some features however are locked behind privacy settings of users and will return as undefined in an API request. 
+
+
