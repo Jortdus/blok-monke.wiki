@@ -11,5 +11,5 @@ APIs often require an API key, a lot of APIs are not free and you buy access to 
 
 * [Google Analytics](https://developers.google.com/analytics/devguides/integrate/)  | API used to retrieve data linked to the activity on your website tracked by google.
 * [Google Maps](https://cloud.google.com/maps-platform/)      | The Google Maps API is widely used, whenever you use a Google Maps widget to show your companies location, you are using an API.
-* Google Fonts     | Most of us have all used a Google Font to improve the look of our website, without noticing you have been using an API.
-* Youtube          | Whenever you embed a video from Youtube on your website, you are using the Youtube API.
+* [Google Fonts](https://developers.google.com/fonts/docs/developer_api)     | Most of us have all used a Google Font to improve the look of our website, without noticing you have been using an API.
+* [Youtube](https://developers.google.com/youtube/documentation/)         | Whenever you embed a video from Youtube on your website, you are using the Youtube API.
