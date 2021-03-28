@@ -21,9 +21,9 @@ the SteamAPI gives access to an HTTP based Web API which can be used to access m
 ## SteamAPI (NPN package)
 Integrating the SteamAPI was done using this [package](https://www.npmjs.com/package/steamapi#steamapigetuserbadgesid-%E2%87%92-codepromiseltplayerbadgesgtcode). It gives you the ability to request a list of data from the SteamAPI. 
 
-``js 
+```javascript
 const SteamAPI = require('steamapi');
 const steam = new SteamAPI('steam token');
-``
+```
 _Initializing a new SteamAPI user _
 
