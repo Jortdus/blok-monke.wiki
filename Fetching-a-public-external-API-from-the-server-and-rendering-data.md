@@ -68,6 +68,11 @@ There is a lot more possible with this API but because of the scope of the proje
 The API gives you the ability to check the games in the users library, how much they have played those games and what games they have played recently.
 
 
+## Sources and websites mentioned 
 
-
-
+[Google Analytics](https://developers.google.com/analytics/devguides/integrate/)
+[Google Maps](https://cloud.google.com/maps-platform/)
+[Google Fonts](https://developers.google.com/fonts/docs/developer_api)
+[Youtube](https://developers.google.com/youtube/documentation/)
+[SteamAPI package](https://www.npmjs.com/package/steamapi#steamapigetuserbadgesid-%E2%87%92-codepromiseltplayerbadgesgtcode)
+[What is an API? In English, please. FreeCodeChamp](https://www.freecodecamp.org/news/what-is-an-api-in-english-please-b880a3214a82/)
