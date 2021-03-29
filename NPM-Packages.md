@@ -6,6 +6,7 @@
 * [Mongoose](https://mongoosejs.com)
 * [Multer](https://www.npmjs.com/package/multer)
 * [Steam API](https://www.npmjs.com/package/steamapi)
+* [eslinter](https://www.npmjs.com/package/eslinter)
 
 ## Dev-Dependencies
 * [nodemon](https://www.npmjs.com/package/nodemon)
