@@ -10,7 +10,7 @@ The user then can add these people to a favorites list. This list can then be vi
 
 ## How to navigate my feature
 
-First you have to login with an existing steam profile. After loggin in you can chose to start the matching progress. The results you see on this page are from a big database with added steam profile's on our website.
+First you have to login with an existing steam profile. After logging in you can chose to start the matching progress. The results you see on this page are from a big database with added steam profile's on our website.
 
 <img width="350" alt="Schermafbeelding 2021-03-27 om 15 02 21" src="https://user-images.githubusercontent.com/70572501/112723163-7c701880-8f0d-11eb-8976-43f06f9d69a6.png"> 
 
