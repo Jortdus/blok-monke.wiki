@@ -41,8 +41,9 @@ You cannot catch those errors, because it depends on your business requirement w
 We have a landing page for error 404`s and error 505`s. A 404 error is to indicate that the browser was able to communicate with a given server, but the server could not find what was requested. The 500 Internal Server Error is a very general HTTP status code that means something has gone wrong on the web site's server but the server could not be more specific on what the exact problem is
 
 For example if you search up ```http://localhost:5000/liked``` Then you wil land on the appropriate page.
-
+![voorbeelderror](https://user-images.githubusercontent.com/43068118/112832482-ac4a2800-9095-11eb-9e91-39bbd294e9a5.png)
 But if you search up ```http://localhost:5000/bruh``` You wil be redirected to the error page.
+![voorbeelderror2](https://user-images.githubusercontent.com/43068118/112832488-ace2be80-9095-11eb-9c83-fe4bd910e0e4.png)
 
 This is the code that redirects the error:
 ```
