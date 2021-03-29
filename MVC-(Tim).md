@@ -71,6 +71,7 @@ Example of our structure:
 Tip:
 Start the project in an MVC. If you have to convert everything halfway through, it can be confusing what should be where. But working with MVC is super handy if you are going to work in a group, it is much less likely that someone overwrites and ruins something of you.
 
+## Resources
 _MVC: Model, View, Controller. (z.d.). Codecademy. Geraadpleegd op 29 maart 2021, van https://www.codecademy.com/articles/mvc_
 
 _MVC Framework - Introduction - Tutorialspoint. (z.d.). Https://Www.Tutorialspoint.Com. Geraadpleegd op 29 maart 2021, van https://www.tutorialspoint.com/mvc_framework/mvc_framework_introduction.htm_
