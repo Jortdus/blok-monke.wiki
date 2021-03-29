@@ -8,6 +8,8 @@ There are three different types of errors in programming:
 * Runtime Errors
 * Logical Errors
 
+
+
 ## Bronnen
 
 https://www.smashingmagazine.com/2020/08/error-handling-nodejs-error-classes/
