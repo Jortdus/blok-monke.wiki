@@ -27,7 +27,7 @@
 ### Topics
 [:globe_with_meridians: Mongoose (Fabian)](https://github.com/Jortdus/blok-monke/wiki/Mongoose-(Fabian))
 
-[:globe_with_meridians: MVC Model (Tim)](https://github.com/Jortdus/blok-monke/wiki/MVC-(Tim)
+[:globe_with_meridians: MVC Model (Tim)](https://github.com/Jortdus/blok-monke/wiki/MVC-(Tim))
 
 [:globe_with_meridians: Error Handling](https://github.com/Jortdus/blok-monke/wiki/Error-handling-(Sietse-Roos))
 
