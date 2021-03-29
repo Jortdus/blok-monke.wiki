@@ -8,7 +8,7 @@ There are three different types of errors in programming:
 * Runtime Errors
 * Logical Errors
 
-### Syntax errors
+### Syntax Errors
 Syntax errors, also called parsing errors, occur at compile time in traditional programming languages and at interpret time in JavaScript.
 
 For example, the following line causes a syntax error because it is missing a closing parenthesis.
@@ -19,7 +19,23 @@ For example, the following line causes a syntax error because it is missing a cl
    //-->
 </script>
 ```
+### Runtime Errors
+Runtime errors, also called exceptions, occur during execution (after compilation/interpretation).
 
+For example, the following line causes a runtime error because here the syntax is correct, but at runtime, it is trying to call a method that does not exist.
+```
+<script type = "text/javascript">
+   <!--
+      window.printme();
+   //-->
+</script>
+```
+Exceptions also affect the thread in which they occur, allowing other JavaScript threads to continue normal execution.
+
+###Logical Errors
+Logic errors can be the most difficult type of errors to track down. These errors are not the result of a syntax or runtime error. Instead, they occur when you make a mistake in the logic that drives your script and you do not get the result you expected.
+
+You cannot catch those errors, because it depends on your business requirement what type of logic you want to put in your program.
 ## Bronnen
 
 https://www.smashingmagazine.com/2020/08/error-handling-nodejs-error-classes/
