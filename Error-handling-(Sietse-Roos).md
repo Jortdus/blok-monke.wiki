@@ -38,7 +38,7 @@ Logic errors can be the most difficult type of errors to track down. These error
 You cannot catch those errors, because it depends on your business requirement what type of logic you want to put in your program.
 
 ## How do we use it in our website?
-internal server error 500
+We have a landing page for error 404`s and error 505`s. A 404 error is to indicate that the browser was able to communicate with a given server, but the server could not find what was requested. The 500 Internal Server Error is a very general HTTP status code that means something has gone wrong on the web site's server but the server could not be more specific on what the exact problem is
 
 ## Bronnen
 
@@ -49,3 +49,7 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/thr
 https://www.pcmag.com/encyclopedia/term/error-handling#:~:text=0%2D9,users%20for%20resolving%20the%20problem.
 
 https://www.techopedia.com/definition/16626/error-handling
+
+https://en.wikipedia.org/wiki/HTTP_404
+
+https://www.westhost.com/knowledgebase/display/WES/What+Is+A+500+error#:~:text=The%20500%20Internal%20Server%20Error,what%20the%20exact%20problem%20is.
