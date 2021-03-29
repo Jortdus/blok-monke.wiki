@@ -38,7 +38,7 @@ Logic errors can be the most difficult type of errors to track down. These error
 You cannot catch those errors, because it depends on your business requirement what type of logic you want to put in your program.
 
 ## How do we use it in our website?
-
+internal server error 500
 
 ## Bronnen
 
