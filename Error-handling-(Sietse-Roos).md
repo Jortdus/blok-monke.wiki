@@ -8,7 +8,16 @@ There are three different types of errors in programming:
 * Runtime Errors
 * Logical Errors
 
+Syntax errors, also called parsing errors, occur at compile time in traditional programming languages and at interpret time in JavaScript.
 
+For example, the following line causes a syntax error because it is missing a closing parenthesis.
+```
+<script type = "text/javascript">
+   <!--
+      window.print(;
+   //-->
+</script>
+```
 
 ## Bronnen
 
