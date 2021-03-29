@@ -70,3 +70,11 @@ Example of our structure:
 
 Tip:
 Start the project in an MVC. If you have to convert everything halfway through, it can be confusing what should be where. But working with MVC is super handy if you are going to work in a group, it is much less likely that someone overwrites and ruins something of you.
+
+_MVC: Model, View, Controller. (z.d.). Codecademy. Geraadpleegd op 29 maart 2021, van https://www.codecademy.com/articles/mvc_
+
+_MVC Framework - Introduction - Tutorialspoint. (z.d.). Https://Www.Tutorialspoint.Com. Geraadpleegd op 29 maart 2021, van https://www.tutorialspoint.com/mvc_framework/mvc_framework_introduction.htm_
+
+_Osmani, A. (z.d.). Learning JavaScript Design Patterns. O’Reilly Online Learning. Geraadpleegd op 29 maart 2021, van https://www.oreilly.com/library/view/learning-javascript-design/9781449334840/ch10s02.html_
+
+_javascript-mvc-todo-app. (z.d.). www.taniarascia.com. Geraadpleegd op 29 maart 2021, van https://www.taniarascia.com/javascript-mvc-todo-app/_
