@@ -1,6 +1,6 @@
 ## Ejs 
 
-We chose ejs because we all knew how it worked and we could get started quickly
+We chose EJS because we all worked with EJS individually and we were most comfortable with it.
 
 We really like working with EJS because it reminds us a bit of PHP. It is clear and nice to use. Setting it up was simple and it works as it should work. 
 It was also convenient that we all used EJS. There were few problems with merging with the .ejs pages.
