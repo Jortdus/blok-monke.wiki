@@ -40,6 +40,18 @@ You cannot catch those errors, because it depends on your business requirement w
 ## How do we use it in our website?
 We have a landing page for error 404`s and error 505`s. A 404 error is to indicate that the browser was able to communicate with a given server, but the server could not find what was requested. The 500 Internal Server Error is a very general HTTP status code that means something has gone wrong on the web site's server but the server could not be more specific on what the exact problem is
 
+For example if you search up ```http://localhost:5000/liked``` Then you wil land on the appropriate page.
+
+But if you search up ```http://localhost:5000/bruh``` You wil be redirected to the error page.
+
+This is the code that redirects the error:
+```
+// 404 error handling
+app.use(function (req, res, next) {
+    res.status(404).render('layouts/error.ejs'), res.status(500).render('layouts/error.ejs')
+})
+```
+
 ## Bronnen
 
 https://www.smashingmagazine.com/2020/08/error-handling-nodejs-error-classes/
