@@ -221,6 +221,7 @@ router.post('/liked', (req, res) => {
 * Refactoring all my code actually helped me understand Node.js more in general (fixing errors and such)
 * Although i haven't had to opportunity to use it in my project the ability to give SchemaTypes certain requirements is extremely handy 
 
+
 ```javascript
 age:     { type: Number, min: 18, max: 65 },
 ```
