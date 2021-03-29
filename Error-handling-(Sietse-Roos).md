@@ -58,14 +58,12 @@ app.use(function (req, res, next) {
 
 ## Bronnen
 
-https://www.smashingmagazine.com/2020/08/error-handling-nodejs-error-classes/
+Better Error Handling In NodeJS With Error Classes. (z.d.). Smashing Magazine. Geraadpleegd op 29 maart 2021, van https://www.smashingmagazine.com/2020/08/error-handling-nodejs-error-classes/
 
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/throw
+PCMag. (z.d.). Definition of error handling. Geraadpleegd op 29 maart 2021, van https://www.pcmag.com/encyclopedia/term/error-handling#:%7E:text=0%2D9,users%20for%20resolving%20the%20problem.
 
-https://www.pcmag.com/encyclopedia/term/error-handling#:~:text=0%2D9,users%20for%20resolving%20the%20problem.
+Error Handling. (z.d.). Techopedia.Com. Geraadpleegd op 29 maart 2021, van https://www.techopedia.com/definition/16626/error-handling
 
-https://www.techopedia.com/definition/16626/error-handling
+HTTP 404. (z.d.). Wikipedia. Geraadpleegd op 29 maart 2021, van https://en.wikipedia.org/wiki/HTTP_404
 
-https://en.wikipedia.org/wiki/HTTP_404
-
-https://www.westhost.com/knowledgebase/display/WES/What+Is+A+500+error#:~:text=The%20500%20Internal%20Server%20Error,what%20the%20exact%20problem%20is.
+What Is A 500 error - WestHost - WestHost Knowledgebase. (z.d.). 500. Geraadpleegd op 29 maart 2021, van https://www.westhost.com/knowledgebase/display/WES/What+Is+A+500+error#:%7E:text=The%20500%20Internal%20Server%20Error,what%20the%20exact%20problem%20is.
