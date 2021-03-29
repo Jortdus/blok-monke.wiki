@@ -1,4 +1,4 @@
-## Wat is error handling
+## What is error handling
 
 ## Bronnen
 
