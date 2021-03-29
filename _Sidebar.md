@@ -33,5 +33,3 @@
 
 [:globe_with_meridians: Fetching a public external API and rendering data (Jort)](https://github.com/Jortdus/blok-monke/wiki/Fetching-a-public-external-API-from-the-server-and-rendering-data)
 
-[readme](https://github.com/Jortdus/blok-monke/wiki/readme)
-
