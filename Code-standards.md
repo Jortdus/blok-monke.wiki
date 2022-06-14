@@ -1,25 +1,26 @@
 ## Code Standards
 
-We believe code standards are even more important when working as a team. When using good code standards the code will stay consistent and other people can read the code much better.
+Wij zijn van mening dat codestandaarden nog belangrijker zijn als je als team werkt. Bij gebruik van goede codestandaarden blijft de code consistent en kunnen andere mensen de code veel beter lezen.
 
 ## HTML
 
-* Use Semantic HTML
-* Only use Div's when absolutely necessary (styling)
-* Clear naming of classes
+* Gebruik van Semantic HTML
+* Alleen divs gebruiken wanneer het nodig is voor styling
+* Duidelijke benaming voor classes
 
 ## CSS
 
-* Consistent use of **EM** & **PX**
-* Space when using rule { in rule declarations
-* Avoid using **float** properties
-* We use **CSS3** syntax
-* Try to avoid !important
-* No inline styling
+* Consistent gebruik van **EM** & **PX**
+* Spatie bij gebruik van regel { in regeldeclaraties
+* Vermijd het gebruik van **float** eigenschappen* 
+* Wij gebruiken **CSS3** syntax
+* Vermijd het gebruik van !important
+* Geen inline styling
 
 ## Javascript
 
-* We make use of **camelCase**
-* We never use **var** only **const** and **let**
-* We use **ES6** syntax
-* We don't end a statement with a semi-colon
+* Wij maken gebruik van **camelCase**
+* Wij gebruiken geen **var** Alleen **const** en **let**
+* Wij gebruiken **ES6** syntax
+* Wij eindigen een statement niet met een puntkomma
+
